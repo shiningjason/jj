@@ -1,0 +1,10 @@
+{
+  "name": "jj",
+  "description": "A personal Claude Code plugin by shiningjason",
+  "version": "0.1.0",
+  "author": {
+    "name": "shiningjason"
+  },
+  "repository": "https://github.com/shiningjason/jj",
+  "license": "MIT"
+}
